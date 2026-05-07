@@ -1,0 +1,10 @@
+The Antigravity RAG Assistant is an intelligent system capable of reading your documents and answering questions about them.
+
+Here are some fun facts about space:
+1. The Sun accounts for 99.86% of the mass in the solar system.
+2. One million Earths could fit inside the Sun.
+3. There are more trees on Earth than stars in the Milky Way. There are about 3 trillion trees on Earth, and between 100-400 billion stars in the galaxy.
+4. Sunset on Mars appears blue because the fine dust makes the blue near the Sun's part of the sky much more prominent.
+5. Venus is the only planet that spins backwards relative to the other planets.
+
+If you are testing the AI, ask it: "Why is the sunset on Mars blue?" or "How many Earths fit in the Sun?"
